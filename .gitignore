@@ -1,0 +1,60 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# ── Virtual environments ───────────────────────────────────────────────────────
+new/
+venv/
+.venv/
+env/
+ENV/
+
+# ── PyInstaller build artefacts ───────────────────────────────────────────────
+build/
+dist/
+*.egg-info/
+
+# ── Data & runtime files ──────────────────────────────────────────────────────
+# Application data (generated at runtime — commit sample/seed files separately)
+data/allotment.json
+data/allotments/
+data/classes.json
+data/excluded_staff.json
+data/halls.json
+data/settings.json
+data/squad_allotment.json
+data/squad_members.json
+data/staff.json
+data/subject_classes.json
+data/subject_experts.json
+data/subject_handlers.json
+
+# Staff spreadsheet (may contain personal/sensitive data)
+staff.xlsx
+
+# Generated PDF reports
+reports/
+
+# ── OS & editor noise ─────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Stray null device file
+nul
+
+# ── Misc ──────────────────────────────────────────────────────────────────────
+*.log
+*.tmp
+*.bak
+
+.claude/
